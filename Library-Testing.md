@@ -40,7 +40,9 @@ Similarly, it is very important to let others know under what licensing are we p
 
 These are often Neglected ! Yet, the most important for true success!!!
 
-### 5.1.2  Functionality <img align="right" width="300" height="250" src="https://github.com/cnkarian/LetsLearn/blob/main/PublicMethods.png">
+### 5.1.2  Functionality 
+
+<img align="right" width="300" height="250" src="https://github.com/cnkarian/LetsLearn/blob/main/PublicMethods.png">
 
 Once the basic usability and compliance aspects of a library is assured, the next most important thing is ensure that the functionality itself is working. When we want to ensure functionality we would need to ensure it for at least the below:
 * List of exposed APIs
