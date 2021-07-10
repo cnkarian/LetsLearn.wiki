@@ -4,8 +4,9 @@ When we think about QUALITY, some of the below are facts about it which comes in
 * Business records Success
 * Shake-hands inspires Confidence
 * Outside as well as Inside
-![Alt text](D:\HOS\Technical\Community\Images\test.png?raw=true "Title")
-* By itself, is a Signature 
+* By itself, is a Signature ![SignatureImage](https://github.com/cnkarian/LetsLearn/blob/main/signature.png)
+
+
 
 	
 
