@@ -19,6 +19,20 @@ The key aspects about software testing, which leads us to quality are
 The key phases of the software testing process in described below:
 ![SoftwareTestingProcess](https://github.com/cnkarian/LetsLearn/blob/main/SotwareTestingProcess.png)
 
+# Library Quality
+* High quality libraries helps thousands of softwares or apps to run well around the globe
+* It may also helps to create more libraries itself, which in-turn results in even more happy softwares
+* Good quality libraries make software development easier, faster & smarter !
+
+# Library Testing – Test Analysis & Plan
+At very basic, we need to 
+* Reserve a duration to test the library at the end of complete development.
+* Similarly a time duration be planned for retesting after any issue found is fixed
+## General Test Aspects
+* Documentation | Usability
+* Compliance
+* Functionality
+* Non-Functional
 
 
 	
