@@ -33,7 +33,7 @@ At very basic, we need to
 * Functionality
 * Non-Functional
 
-### Documentation: Usability & Compliance <img align="right" width="300" height="300" src="https://github.com/cnkarian/LetsLearn/blob/main/ReadmeCompliance.png">
+### Documentation: Usability & Compliance <img align="right" width="300" height="250" src="https://github.com/cnkarian/LetsLearn/blob/main/ReadmeCompliance.png">
 After we have developed a library successfully, when we want to contribute it to the opensource, one of the main factor which decides the adoption rate of the library by others is its documentation. Yes, the documentation about the features of our library, its usage patterns etc are the very important for any developer to consume your library successfully. 
 
 Similarly, it is very important to let others know under what licensing are we publishing the library so that, others can take an informed decision while they consider our library for usage in their app or project.
