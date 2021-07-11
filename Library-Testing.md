@@ -42,26 +42,35 @@ These are often Neglected ! Yet, the most important for true success!!!
 
 ### 5.1.2  Functionality 
 
-<img align="right" width="300" height="250" src="https://github.com/cnkarian/LetsLearn/blob/main/PublicMethods.png">
-
 Once the basic usability and compliance aspects of a library is assured, the next most important thing is ensure that the functionality itself is working. When we want to ensure functionality we would need to ensure it for at least the below:
 * List of exposed APIs
-       For a new library, the list of exposed/public APIs is to be carefully chosen. Keep irrelevant methods as public is not a good practice and will just add confusion to people who tries to use the library, after you may opensource it.
-
-When it comes to a situation of working on porting a library to a new platform, its important to test whether all of the public methods in the reference version of the library is available in the ported version as well, whether the behavior is same as that of the reference library version. To help this, we can write some piece of code like in the below:
-
-
-       try {
-            Class thisClass = CircleImageView.class;
-            Method[] methods = thisClass.getDeclaredMethods();
-
-            for (int i = 0; i < methods.length; i++) {
-                System.out.println("CIV_CLASSES : " + methods[i].toString());
-            }
-        } catch (Throwable e) {
-            System.err.println(e);
-        }
 * Method signatures – Optimized | Comparable
 * XML Attributes
 * Mixed test with other libraries
-* Parallel use of library 
+* Parallel use of library
+
+**List of exposed APIs:**
+For a new library, the list of exposed/public APIs is to be carefully chosen. Keep irrelevant methods as public is not a good practice and will just add confusion to people who tries to use the library, after you may opensource it.
+
+When it comes to a situation of working on porting a library to a new platform, its important to test whether all of the public methods in the reference version of the library is available in the ported version as well, whether the behavior is same as that of the reference library version. 
+
+To help this, we can write some piece of code like in the below:
+
+<img align="right" width="300" height="250" src="https://github.com/cnkarian/LetsLearn/blob/main/PublicMethods.png">
+
+       try 
+       { 
+            Class thisClass = CircleImageView.class;
+            Method[] methods = thisClass.getDeclaredMethods();
+            for (int i = 0; i < methods.length; i++) 
+            {
+                System.out.println("CIV_CLASSES : " + methods[i].toString());
+            }
+        } 
+        catch (Throwable e) 
+        {
+            System.err.println(e);
+        }
+
+**Method Signatures:**
+The method signature should be optimized. Its better when we take only the necessary parameters as inputs. Similarly if we can get a parameter from one of the composite data-type parameter, then it wouldn't be ideal to have it passed as yet another parameters separately. While working on porting projects for libraries, it is better to keep it as close as possible to the reference library, because it would make it easier for developers on new platform to adopt the ported library.
