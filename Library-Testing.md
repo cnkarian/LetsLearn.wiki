@@ -131,8 +131,8 @@ One of the key trait required by an engineer while doing the quality assessment 
 * Graphic loading durations
 * Image - Type | Size | Encoding
 
-To give an example of how things may break in case of a porting project, showing below an example:
-<p align="center">
+To give an example of how things may break, have a look at the below example:
+<p align="left">
 <img width="300" height="550" src="https://github.com/cnkarian/LetsLearn/blob/main/BugSample.png">
 <img width="300" height="550" src="https://github.com/cnkarian/LetsLearn/blob/main/BugSample2.png">
 </p>
