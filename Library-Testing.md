@@ -123,3 +123,16 @@ Having said this, during the test execution phase, below are some of the key thi
 * In case defects are found, Bug-Reports are filed.
 * It may also involve the regression testing once a fix is released for a bug filed.
 
+One of the key trait required by an engineer while doing the quality assessment is sharp observation. Taking a graphical library as an example, while we execute, we may need to look into the following very carefully:
+
+* Shapes of graphics rendered
+* Animation effects for normal or edge cases
+* Different views – List | Grid
+* Graphic loading durations
+* Image - Type | Size | Encoding
+
+To give an example of how things may break in case of a porting project, showing below an example:
+<p align="center">
+<img width="300" height="550" src="https://github.com/cnkarian/LetsLearn/blob/main/BugSample.png">
+<img width="300" height="550" src="https://github.com/cnkarian/LetsLearn/blob/main/BugSample2.png">
+</p>
