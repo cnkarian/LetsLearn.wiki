@@ -73,4 +73,13 @@ To help this, we can write some piece of code like in the below:
         }
 
 **Method Signatures:**
-The method signature should be optimized. Its better when we take only the necessary parameters as inputs. Similarly if we can get a parameter from one of the composite data-type parameter, then it wouldn't be ideal to have it passed as yet another parameters separately. While working on porting projects for libraries, it is better to keep it as close as possible to the reference library, because it would make it easier for developers on new platform to adopt the ported library.
+The method signature should be optimized. Its better when we take only the necessary parameters as inputs. Similarly if we can get a parameter from one of the composite data-type parameter, then it wouldn't be ideal to have it passed as yet another parameters separately. 
+
+While working on porting projects for libraries, it is better to keep it as close as possible to the reference library, because it would make it easier for developers on new platform to adopt the ported library.
+
+**XMl Attributes:**
+XML layout inflation based on the XML attributes defined in the layout file is one of the feature that makes development very fast and also quite easy for even the beginners. It is thus important to test whether all of the attributes supported by a library are working properly. 
+
+If an attribute is of enumerated type, then we must verify all of the values that the enumeration supports. In case the attribute takes some primary data type, then an optimized test design approach has to be taken up to ensure that the functionality related to the attribute works well & gracefully for any input it may be given with.
+
+While we work on library porting projects, we need to ensure that all of the attributes which are supported by the reference library are also supported in the ported library. This will help the developers use the library the same way as they have used it any other platform.
