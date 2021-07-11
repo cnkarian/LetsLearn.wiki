@@ -136,3 +136,15 @@ To give an example of how things may break, have a look at the below example:
 <img width="300" height="550" src="https://github.com/cnkarian/LetsLearn/blob/main/BugSample.png">
 <img width="300" height="550" src="https://github.com/cnkarian/LetsLearn/blob/main/BugSample2.png">
 </p>
+
+# 8  Bug Reporting
+
+* One of the key result after test execution is finding bugs
+* Under the repository, navigate to “Issues” tab.
+* Choose to create “New Issue”
+* A template of “Bug report” will appear.
+* Choose this and click on “Get Started”
+* A template with pre-filled structure appears in which the data relevant to issue can be filled and then click “Submit new issue”
+* Once submitted, change the label as “Bug”
+* A bug report should be created in very detail so that the person addressing it will get all of the information from within the bug report itself without having to contact you.
+<img align="left" width="550" height="550" src="https://github.com/cnkarian/LetsLearn/blob/main/BugReportTemplate.png">
