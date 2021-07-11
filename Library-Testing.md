@@ -109,4 +109,8 @@ To design test cases, there are several different techniques that can be used. S
 * https://www.guru99.com/white-box-testing.html
 * https://www.guru99.com/software-testing-techniques.html
 
+When we do test design, it would a good practice to include cases to verify the existence of readme, license, changelog files. When working on porting projects, it would be very crucial to ensure these are aligned appropriately with that of the reference library.
+
+# Library Testing – Test Execution
+
 
