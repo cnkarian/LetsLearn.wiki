@@ -46,7 +46,7 @@ Once the basic usability and compliance aspects of a library is assured, the nex
 * List of exposed APIs
 * Method signatures – Optimized | Comparable
 * XML Attributes
-* Mixed test with other libraries
+* 3rd party libraries dependency
 * Parallel use of library
 
 **List of exposed APIs:**
@@ -83,3 +83,8 @@ XML layout inflation based on the XML attributes defined in the layout file is o
 If an attribute is of enumerated type, then we must verify all of the values that the enumeration supports. In case the attribute takes some primary data type, then an optimized test design approach has to be taken up to ensure that the functionality related to the attribute works well & gracefully for any input it may be given with.
 
 While we work on library porting projects, we need to ensure that all of the attributes which are supported by the reference library are also supported in the ported library. This will help the developers use the library the same way as they have used it any other platform.
+
+**3rd party libraries dependency:**
+When a library depends on other 3rd party libraries, it is very important to check if the features which depend on those external libraries are working properly. While we work on porting of libraries to work on a different platform, such APIs or features be specially tested is very key to maintaining quality.
+
+To site an example, lets take zhihu/Matisse. This is a library which is used to load images or videos from gallery using different image loading engines. It depends on Glide or Picasso or even customer image loaders. In these kind of libraries or features, its required to ensure we test such features which depends on another third party library.
