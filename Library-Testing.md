@@ -46,6 +46,21 @@ These are often Neglected ! Yet, the most important for true success!!!
 
 Once the basic usability and compliance aspects of a library is assured, the next most important thing is ensure that the functionality itself is working. When we want to ensure functionality we would need to ensure it for at least the below:
 * List of exposed APIs
+       For a new library, the list of exposed/public APIs is to be carefully chosen. Keep irrelevant methods as public is not a good practice and will just add confusion to people who tries to use the library, after you may opensource it.
+
+When it comes to a situation of working on porting a library to a new platform, its important to test whether all of the public methods in the reference version of the library is available in the ported version as well, whether the behavior is same as that of the reference library version. To help this, we can write some piece of code like in the below:
+
+
+       try {
+            Class thisClass = CircleImageView.class;
+            Method[] methods = thisClass.getDeclaredMethods();
+
+            for (int i = 0; i < methods.length; i++) {
+                System.out.println("CIV_CLASSES : " + methods[i].toString());
+            }
+        } catch (Throwable e) {
+            System.err.println(e);
+        }
 * Method signatures – Optimized | Comparable
 * XML Attributes
 * Mixed test with other libraries
