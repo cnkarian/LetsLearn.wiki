@@ -94,3 +94,6 @@ While we work on library porting projects, we need to ensure that all of the att
 When a library depends on other 3rd party libraries, it is very important to check if the features which depend on those external libraries are working properly. While we work on porting of libraries to work on a different platform, such APIs or features be specially tested is very key to maintaining quality.
 
 To site an example, lets take zhihu/Matisse. This is a library which is used to load images or videos from gallery using different image loading engines. It depends on Glide or Picasso or even customer image loaders. In these kind of libraries or features, its required to ensure we test such features which depends on another third party library.
+
+# 6  Library Testing – Test Design
+Now we have covered already what are the different aspects to consider when we test a library. This essentially forms the strategy. The next key activity to perform is to design the test cases. It is very significant to have a properly documented test case suite for our library as it will ensure that we have a definite set of user scenarios which can be repeatedly verified.
